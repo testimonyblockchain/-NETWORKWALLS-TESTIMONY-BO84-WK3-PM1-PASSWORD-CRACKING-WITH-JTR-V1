@@ -6,10 +6,11 @@ my 3rd week of cybersecurity internship with networkwalks
  i faced some erors while installing johnny gui,but i solved it
  # if u are using kali,u have to go to their web johny gui web and in the official ,copy the code and paste in ur terminal
  
+<img width="1366" height="768" alt="Screenshot From 2026-12-01 15-45-59" src="https://github.com/user-attachments/assets/7d7018b1-8f0e-417b-a7ee-da43886a72fc" />
  
  <img width="1366" height="768" alt="Screenshot From 2026-12-01 15-43-53" src="https://github.com/user-attachments/assets/19bd2961-06d5-490b-9342-603245565062" />
 
-<img width="1366" height="768" alt="Screenshot From 2026-12-01 15-45-59" src="https://github.com/user-attachments/assets/7d7018b1-8f0e-417b-a7ee-da43886a72fc" />
+then press johnny in the terminal of kali
 
 <img width="1366" height="768" alt="Screenshot From 2026-12-01 15-46-29" src="https://github.com/user-attachments/assets/cb40214e-7244-4b29-82fd-764dbf3dbdae" />
 
@@ -18,9 +19,10 @@ my 3rd week of cybersecurity internship with networkwalks
  <img width="1366" height="768" alt="Screenshot From 2026-12-01 15-44-59" src="https://github.com/user-attachments/assets/abbcf99a-96d8-4719-b5b2-388b8269feb1" />
 
  
-# then i tried creating a locked pdf file to upload inside the onlinehashcrack.com,i had to install pyhanko sincwe i am using kali,it was  a little bit difficult,so i had to do pip install pyhanko in the terminal first ,CHANGE TO SOURCE VENV/BIN/ACTIVATE FIRST
+# then i tried creating a locked pdf file to upload inside the onlinehashcrack.com
 
-<img width="1366" height="768" alt="Screenshot From 2026-12-03 10-56-06" src="https://github.com/user-attachments/assets/74d1d699-ca61-4609-a971-09814ebc1e6c" />
+<img width="1366" height="768" alt="Screenshot From 2026-12-07 21-15-20" src="https://github.com/user-attachments/assets/62160b86-748b-4ce5-86e9-4d3e6ad0b2b6" />
+
 
 
 # then after that i wrote this command below in the terminaL
